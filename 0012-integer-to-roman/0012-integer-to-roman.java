@@ -15,9 +15,6 @@ class Solution {
             }
         }
 
-        return sb.toString();
-
-
-        
+        return sb.toString();    
     }
 }
